@@ -46,3 +46,6 @@
 - [翻译常见问题](https://github.com/lbc-team/Pioneer/wiki/%E5%B8%B8%E8%A7%81%E7%BF%BB%E8%AF%91%E9%97%AE%E9%A2%98)
 
 
+## 翻译赞助
+
+[![Cell NetWork](https://img.learnblockchain.cn/pics/20200724214936.png "CellnetWork")](https://www.cellnetwork.io/?utm_souce=learnblockchain#)

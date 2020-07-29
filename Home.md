@@ -50,7 +50,7 @@ cat filename | grep -v ^$ | wc -l
 ## 其他
 
 - [翻译常见问题](https://github.com/lbc-team/Pioneer/wiki/%E5%B8%B8%E8%A7%81%E7%BF%BB%E8%AF%91%E9%97%AE%E9%A2%98)
-
+- [文章主要来源](https://github.com/lbc-team/Pioneer/wiki/%E6%96%87%E6%A1%A3%E4%B8%BB%E8%A6%81%E6%9D%A5%E6%BA%90)
 
 ## 翻译赞助
 

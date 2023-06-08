@@ -30,7 +30,7 @@
 
 ## 学分
 
-**每行译文**会受到奖励一个学分奖励。
+按原文计，每行 1 学分奖励，不计算代码、图片、链接。
 
 参与译文的校对同样也可以获得奖励，每校对 4 行译文奖励一个学分。
 
@@ -50,6 +50,3 @@ python validLine.py 文件名
 - [翻译常见问题](https://github.com/lbc-team/Pioneer/wiki/%E5%B8%B8%E8%A7%81%E7%BF%BB%E8%AF%91%E9%97%AE%E9%A2%98)
 - [文章主要来源](https://github.com/lbc-team/Pioneer/wiki/%E6%96%87%E6%A1%A3%E4%B8%BB%E8%A6%81%E6%9D%A5%E6%BA%90)
 
-## 翻译赞助
-
-[![Cell NetWork](https://img.learnblockchain.cn/pics/20200724214936.png "CellnetWork")](https://www.cellnetwork.io/?utm_souce=learnblockchain#)

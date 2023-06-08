@@ -1,5 +1,7 @@
 登链翻译计划，做勇敢的拓荒者。
 
+不看教程[直接认领](https://github.com/lbc-team/Pioneer/issues?q=is%3Aissue+is%3Aopen+label%3A%E5%BE%85%E8%AE%A4%E9%A2%86)
+
 ## 译者教程
 
 ### 如何参与翻译
@@ -49,6 +51,7 @@ python validLine.py 文件名
 
 并可将NFT制作为勋章挂在社区网站所有个人信息卡片上
 >此部分需求正在完善中，完善后所有参与翻译计划的用户都可铸造(包括历史参与者)
+>更多激励也正在努力争取中
 
 ## 其他
 

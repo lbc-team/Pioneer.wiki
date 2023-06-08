@@ -50,3 +50,9 @@ python validLine.py 文件名
 - [翻译常见问题](https://github.com/lbc-team/Pioneer/wiki/%E5%B8%B8%E8%A7%81%E7%BF%BB%E8%AF%91%E9%97%AE%E9%A2%98)
 - [文章主要来源](https://github.com/lbc-team/Pioneer/wiki/%E6%96%87%E6%A1%A3%E4%B8%BB%E8%A6%81%E6%9D%A5%E6%BA%90)
 
+## 运营支持
+1、整理推荐文章，关掉不符合翻译要求的推荐，并说明关闭原因
+2、将原文链接整理未md文件并发布翻译任务
+3、在译者参与翻译期间提供支持
+4、在翻译完成后在社区网站上发布译文和学分激励
+5、坚持引入优质英文技术内容的重要使命，推行翻译计划稳步进行

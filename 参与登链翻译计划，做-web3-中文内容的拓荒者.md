@@ -1,6 +1,6 @@
 
 
-不看教程[直接认领](https://github.com/lbc-team/Pioneer/issues?q=is%3Aissue+is%3Aopen+label%3A%E5%BE%85%E8%AE%A4%E9%A2%86)
+不看教程[直接认领](https://github.com/lbc-team/Pioneer/issues?q=is%3Aissue+is%3Aopen+label%3A%E5%BE%85%E8%AE%A4%E9%A2%86)翻译任务
 
 ## 译者教程
 
@@ -47,10 +47,11 @@ python validLine.py 文件名
 ```
 ## 荣誉
 
-参与翻译计划的译者可以将自己的译文铸造为翻译存证 NFT
+参与翻译计划的小伙伴可铸造一枚 Pioneer NFT，该 NFT 不仅是登链社区译者身份的象征，还会记录你在翻译计划翻译的文章数量和全部译文
 
-并可将NFT制作为勋章挂在社区网站所有个人信息卡片上
->此部分需求正在完善中，完善后所有参与翻译计划的用户都可铸造(包括历史参与者)
+并可将 NFT 制作为勋章，在社区网站上所有显示个人信息卡片的地方展示
+
+>此部分需求正在完善中，完善后所有参与翻译计划的译者都可铸造(包括历史参与者)
 >更多激励也正在努力争取中
 
 ## 其他

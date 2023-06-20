@@ -1,4 +1,4 @@
-
+# 参与登链翻译计划，做 web3 中文内容的拓荒者
 
 不看教程[直接认领](https://github.com/lbc-team/Pioneer/issues?q=is%3Aissue+is%3Aopen+label%3A%E5%BE%85%E8%AE%A4%E9%A2%86)翻译任务
 
